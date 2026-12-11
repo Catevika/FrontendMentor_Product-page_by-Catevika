@@ -1,31 +1,7 @@
-import React, {
-	createContext,
-	useContext,
-	useEffect,
-	useReducer,
-	useState,
-} from "react";
+import React, { useEffect, useReducer, useState } from "react";
 import { INITIAL_STATE } from "./CartContextState";
-import CartReducer, { type CartAction } from "./CartReducer";
-import type { CartState } from "../../types";
-
-type CartContextValue = CartState & {
-	count: number;
-	setCount: React.Dispatch<React.SetStateAction<number>>;
-	dispatch: React.Dispatch<CartAction>;
-};
-
-export const CartContext = createContext<CartContextValue | undefined>(
-	undefined
-);
-
-export const useCart = () => {
-	const context = useContext(CartContext);
-	if (!context) {
-		throw new Error("useCart must be used within a CartContextProvider");
-	}
-	return context;
-};
+import CartReducer from "./CartReducer";
+import { CartContext } from "./CartContext";
 
 export const CartContextProvider: React.FC<{ children: React.ReactNode }> = ({
 	children,

@@ -15,7 +15,7 @@ const CartReducer = (state: CartState, action: CartAction): CartState => {
 				error: false,
 			};
 
-		case "REMOVE_FROM_CART":
+		case "REMOVE_FROM_CART": {
 			const index = state.cart.findIndex(
 				(cartItem) => cartItem.id === action.id
 			);
@@ -29,6 +29,7 @@ const CartReducer = (state: CartState, action: CartAction): CartState => {
 				isFetching: false,
 				error: false,
 			};
+		}
 
 		case "RESET_CART":
 			return {

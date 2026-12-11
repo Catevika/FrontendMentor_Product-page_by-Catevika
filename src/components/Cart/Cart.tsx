@@ -1,4 +1,4 @@
-import { useCart } from "../../Context/CartContext/CartContextProvider";
+import { useCart } from "../../Context/CartContext/CartContext";
 import iconDelete from "../../assets/icons/icon-delete.svg";
 
 const Cart = () => {

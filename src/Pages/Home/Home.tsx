@@ -4,7 +4,7 @@ import LightBox from "../../components/LightBox/LightBox";
 import Cart from "../../components/Cart/Cart";
 import minus from "../../assets/icons/icon-minus.svg";
 import plus from "../../assets/icons/icon-plus.svg";
-import { useCart } from "../../Context/CartContext/CartContextProvider";
+import { useCart } from "../../Context/CartContext/CartContext";
 import { bigImages, thumbnailImages } from "../../data";
 
 const Home = ({ isCartOpen }: { isCartOpen: boolean }) => {

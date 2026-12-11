@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom";
 import type { NavbarType } from "../../types";
-import { useCart } from "../../Context/CartContext/CartContextProvider";
+import { useCart } from "../../Context/CartContext/CartContext";
 import logo from "../../assets/logo.svg";
 import avatar from "../../assets/images/image-avatar.png";
 
